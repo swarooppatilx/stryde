@@ -17,7 +17,7 @@
     "lefthook": "^2.1.12",
     "turbo": "^2.10.12",
     "typescript": "catalog:",
-    "vite": "^8.3.5"
+    "vite": "^8.3.7"
   },
   "engines": {
     "node": ">=20"
