@@ -14,10 +14,10 @@
   },
   "devDependencies": {
     "@biomejs/biome": "catalog:",
-    "lefthook": "^2.1.12",
-    "turbo": "^2.10.12",
+    "lefthook": "^2.3.3",
+    "turbo": "^2.11.17",
     "typescript": "catalog:",
-    "vite": "^8.3.5"
+    "vite": "^8.4.4"
   },
   "engines": {
     "node": ">=20"
