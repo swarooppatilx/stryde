@@ -21,7 +21,7 @@
     "@worldcoin/idkit-core": "4.6.0",
     "@worldcoin/idkit-server": "^1.1.1",
     "expo-server-sdk": "^7.2.0",
-    "hono": "^4.13.16",
+    "hono": "^4.13.26",
     "jose": "6.2.15",
     "viem": "catalog:"
   },
